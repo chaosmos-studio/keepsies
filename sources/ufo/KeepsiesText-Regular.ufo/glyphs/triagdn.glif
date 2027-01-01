@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="triagdn" format="2">
+  <advance width="593"/>
+  <unicode hex="25BC"/>
+  <outline>
+    <contour>
+      <point x="506" y="532" type="curve"/>
+      <point x="298" y="532" type="line"/>
+      <point x="85" y="532" type="line"/>
+      <point x="59" y="530"/>
+      <point x="38" y="509"/>
+      <point x="38" y="482" type="curve" smooth="yes"/>
+      <point x="38" y="474"/>
+      <point x="40" y="467"/>
+      <point x="43" y="459" type="curve"/>
+      <point x="254" y="77" type="line"/>
+      <point x="264" y="62"/>
+      <point x="279" y="53"/>
+      <point x="297" y="53" type="curve"/>
+      <point x="316" y="54"/>
+      <point x="331" y="63"/>
+      <point x="340" y="79" type="curve" smooth="yes"/>
+      <point x="551" y="461" type="line" smooth="yes"/>
+      <point x="554" y="467"/>
+      <point x="555" y="473"/>
+      <point x="555" y="480" type="curve" smooth="yes"/>
+      <point x="556" y="509"/>
+      <point x="534" y="530"/>
+    </contour>
+  </outline>
+</glyph>
